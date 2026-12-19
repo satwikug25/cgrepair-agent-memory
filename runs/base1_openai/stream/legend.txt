@@ -1,0 +1,18 @@
+MULTI-ENV RULES (env identity -> operation; the model must learn this):
+  E=sita: op=look#0
+    tool depends on 'shape' (disclosed), same every stage: dor->tul4, kel->tul6, mux->tul4, pob->tul2, riln->tul4, shg->tul1, shh->tul0, vin->tul5
+  E=jila: op=look#1
+    tool depends on 'color' (disclosed), same every stage: az->tul3, be->tul6, clg->tul2, clh->tul0, cy->tul6, du->tul4, em->tul5, fo->tul6
+  E=tazu: op=look#2
+    tool depends on 'material' (disclosed), same every stage: ka->tul2, lo->tul3, mi->tul2, mtg->tul1, mth->tul4, nu->tul3, op->tul5, qu->tul1
+  E=gotu: op=look#3
+    tool depends on 'pattern' (disclosed), same every stage: pa->tul6, pb->tul1, pc->tul7, pd->tul2, pe->tul6, pf->tul5, pg->tul0, ph->tul6
+  E=qeji: op=look#4
+    tool depends on 'texture' (disclosed), same every stage: ta->tul5, tb->tul0, tc->tul5, td->tul0, te->tul7, tf->tul5, tg->tul0, th->tul6
+  E=gaja: op=look#5
+    tool depends on 'weight' (disclosed), same every stage: wa->tul3, wb->tul1, wc->tul3, wd->tul3, we->tul5, wf->tul0, wg->tul4, wh->tul1
+  E=wini: op=look#6
+    tool depends on 'size' (disclosed), same every stage: sa->tul4, sb->tul3, sc->tul2, sd->tul4, se->tul4, sf->tul5, sg->tul5, sh->tul2
+  E=cera: op=look#7
+    tool depends on 'edge' (disclosed), same every stage: ea->tul5, eb->tul1, ec->tul4, ed->tul5, ee->tul0, ef->tul0, eg->tul5, eh->tul0
+  (property 'finish' is IRRELEVANT)

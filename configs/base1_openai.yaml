@@ -1,0 +1,70 @@
+# Main experiment, OpenAI backbone, sized for a ~$20 budget: PropWorld Base-1 (Memory-Collapse-Eval), DC with ground-truth
+# feeding as the continually updated memory, one OpenAI model for everything.
+run:
+  tag: base1_openai
+  seed: 0
+
+llm:
+  provider: openai
+  model: gpt-5.4-mini             # the paper harness's default backbone
+  budget_usd: 18                  # hard spending cap for this run (stops new calls)
+  api_key_env: OPENAI_API_KEY
+  # reasoning_effort per role; "none" = no-think, as in the paper's runs
+  effort: {agent: none, curator: none, repair: low}
+  max_tokens: {agent: 1024, curator: 8000, repair: 8000}
+  # $ per 1M tokens [input, output], OpenAI model page (checked 2026-12-03).
+  # Cached-input discounts are ignored, so recorded costs slightly overestimate.
+  prices: {gpt-5.4-mini: [0.75, 4.50]}
+
+# Same world as configs/propworld_base1.yaml in the released repo (8 look-envs x
+# 8 values = 64 facts); world fingerprint sita,jila,tazu,gotu,qeji,gaja,wini,cera.
+env:
+  world_seed: 0
+  num_stages: 1
+  op_counts: {look: 8}
+  value_domain: 8
+  explicit_var_count: 2
+  num_regimes: 2
+  env_structure: flat
+  train_seed: 42
+  train_schedule: random
+  eval_seed: 7777
+  gen_mode: oracle
+  gt_labels: true
+  agent_max_tokens: 96
+
+sets:
+  detect_seed: 7777            # A: the paper's fixed eval set
+  validation_seeds: [101]      # B: 1 item per fact (budget)
+  test_seeds: [201, 202]       # C: 2 items per fact
+
+stream:
+  n_train: 384
+  n_epochs: 2                  # 768 episodes, as in Base-1
+  batch_size: 4                # native curate batching -> 192 updates
+  eval_every_updates: 6        # native cadence -> 32 checkpoints
+  word_cap: 900
+  gt: true                     # dc_gt
+  max_updates: null
+
+mine:
+  confirm_repeats: 2
+  n_old_other_facts: 3        # budget (was 6)
+  n_recent_facts: 4           # budget (was 8)
+  max_cases: 30               # low end of the proposal's 30-50
+  seed: 0
+
+repair:
+  methods: [no_repair, rollback, raw_episode, full_rewrite, local_patch,
+            local_patch_no_cex, local_patch_no_locality]
+  k_candidates: 3
+  validate: true
+  lambda: 1.0
+  beta: 0.5
+  eps: 0.1
+  full_rewrite_sees_prev: true
+
+final:
+  heldout_sample: 16           # budget: old+recent C items + 16 others per case
+
+workers: 8

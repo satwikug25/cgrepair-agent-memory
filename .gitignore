@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+third_party/
+
+# keep only the main run's results
+runs/*
+!runs/base1_openai/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+
+# large video, not committed
+slides/*.mp4

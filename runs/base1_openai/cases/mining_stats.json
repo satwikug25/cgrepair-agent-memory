@@ -1,0 +1,7 @@
+{
+  "transitions": 32,
+  "candidate_regressions": 65,
+  "confirmed": 25,
+  "transitions_with_gain": 30,
+  "cases_kept": 25
+}

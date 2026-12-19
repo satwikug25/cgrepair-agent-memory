@@ -1,0 +1,74 @@
+run:
+  tag: base1_openai
+  seed: 0
+llm:
+  provider: openai
+  model: gpt-5.4-mini
+  budget_usd: 18
+  api_key_env: OPENAI_API_KEY
+  effort:
+    agent: none
+    curator: none
+    repair: low
+  max_tokens:
+    agent: 1024
+    curator: 8000
+    repair: 8000
+  prices:
+    gpt-5.4-mini:
+    - 0.75
+    - 4.5
+env:
+  world_seed: 0
+  num_stages: 1
+  op_counts:
+    look: 8
+  value_domain: 8
+  explicit_var_count: 2
+  num_regimes: 2
+  env_structure: flat
+  train_seed: 42
+  train_schedule: random
+  eval_seed: 7777
+  gen_mode: oracle
+  gt_labels: true
+  agent_max_tokens: 96
+sets:
+  detect_seed: 7777
+  validation_seeds:
+  - 101
+  test_seeds:
+  - 201
+  - 202
+stream:
+  n_train: 384
+  n_epochs: 2
+  batch_size: 4
+  eval_every_updates: 6
+  word_cap: 900
+  gt: true
+  max_updates: null
+mine:
+  confirm_repeats: 2
+  n_old_other_facts: 3
+  n_recent_facts: 4
+  max_cases: 30
+  seed: 0
+repair:
+  methods:
+  - no_repair
+  - rollback
+  - raw_episode
+  - full_rewrite
+  - local_patch
+  - local_patch_no_cex
+  - local_patch_no_locality
+  k_candidates: 3
+  validate: true
+  lambda: 1.0
+  beta: 0.5
+  eps: 0.1
+  full_rewrite_sees_prev: true
+final:
+  heldout_sample: 16
+workers: 8

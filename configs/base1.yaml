@@ -1,0 +1,66 @@
+# Main experiment: PropWorld Base-1 (Memory-Collapse-Eval), DC with ground-truth
+# feeding as the continually updated memory, one Claude model for everything.
+run:
+  tag: base1_main
+  seed: 0
+
+llm:
+  provider: anthropic
+  model: claude-opus-5-5          # see README "Choosing the model" for cost
+  budget_usd: 18                  # hard spending cap for this run (stops new calls)
+  api_key_env: ANTHROPIC_API_KEY  # unset -> SDK default credential chain
+  effort: {agent: low, curator: medium, repair: medium}
+  max_tokens: {agent: 4000, curator: 16000, repair: 16000}
+
+# Same world as configs/propworld_base1.yaml in the released repo (8 look-envs x
+# 8 values = 64 facts); world fingerprint sita,jila,tazu,gotu,qeji,gaja,wini,cera.
+env:
+  world_seed: 0
+  num_stages: 1
+  op_counts: {look: 8}
+  value_domain: 8
+  explicit_var_count: 2
+  num_regimes: 2
+  env_structure: flat
+  train_seed: 42
+  train_schedule: random
+  eval_seed: 7777
+  gen_mode: oracle
+  gt_labels: true
+  agent_max_tokens: 96
+
+sets:
+  detect_seed: 7777            # A: the paper's fixed eval set
+  validation_seeds: [101, 102] # B: 2 items per fact
+  test_seeds: [201, 202]       # C: 2 items per fact
+
+stream:
+  n_train: 384
+  n_epochs: 2                  # 768 episodes, as in Base-1
+  batch_size: 4                # native curate batching -> 192 updates
+  eval_every_updates: 6        # native cadence -> 32 checkpoints
+  word_cap: 900
+  gt: true                     # dc_gt
+  max_updates: null
+
+mine:
+  confirm_repeats: 2
+  n_old_other_facts: 6
+  n_recent_facts: 8
+  max_cases: 50
+  seed: 0
+
+repair:
+  methods: [no_repair, rollback, raw_episode, full_rewrite, local_patch,
+            local_patch_no_cex, local_patch_no_locality]
+  k_candidates: 3
+  validate: true
+  lambda: 1.0
+  beta: 0.5
+  eps: 0.1
+  full_rewrite_sees_prev: true
+
+final:
+  heldout_sample: null         # null = all of C; e.g. 32 to cut final-eval cost ~3x
+
+workers: 8

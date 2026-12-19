@@ -1,0 +1,216 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{caption}
+\usepackage[compact]{titlesec}
+\titlespacing*{\section}{0pt}{1.2ex plus .3ex}{0.8ex}
+\titlespacing*{\subsection}{0pt}{1ex plus .3ex}{0.6ex}
+\setlength{\bibsep}{1pt plus 0.3ex}
+\renewcommand{\bibfont}{\footnotesize}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\captionsetup{font=small,labelfont=bf}
+
+\newcommand{\Mprev}{M_{t-1}}
+\newcommand{\Mcur}{M_{t}}
+\newcommand{\Aold}{\hat{A}_{\mathrm{old}}}
+\newcommand{\Arec}{\hat{A}_{\mathrm{recent}}}
+\newcommand{\method}{\textsc{LocalPatch}}
+
+\title{Counterexample-Guided Local Repair of\\Continually Updated Agent Memories}
+\author{Satwik Mallajosyula \qquad Tejna Dasari\\
+University of Illinois Urbana-Champaign\\
+\small CS~598: LLM Pre- and Post-Training, Fall 2026}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+LLM agents increasingly improve themselves by writing what they learn into a textual memory that an LLM rewrites after new experience. Recent work shows that such consolidation can silently break tasks the agent already solved. We study how to \emph{repair} such regressions after they happen. Given a confirmed regression, our method, \method{}, diffs the memory before and after the harmful update at the clause level, uses the failing task (the counterexample) to pick the clause most likely responsible, asks an LLM for a minimal edit to that one clause, and commits the edit only if a held-out validation check shows the old task recovers without losing recent gains. On 25 confirmed regressions mined from a Dynamic Cheatsheet memory on PropWorld with \texttt{gpt-5.4-mini}, \method{} has the highest rate of successful repairs among seven conditions (52\% vs.\ 40\% for full rewriting, 16\% for rollback, 8\% for no repair) while changing 5 tokens of memory on average versus 26 for full rewriting and costing about 40\% less. Full rewriting recovers the old task somewhat more often (0.72 vs.\ 0.60), but at a larger cost in recent-task accuracy, and the difference is not significant at this sample size. Ablations show that the counterexample is the critical ingredient: without it, recovery falls from 0.60 to 0.22. Validated patches from the pipeline can also serve as supervision for post-training a dedicated memory repairer, which we outline as future work.
+\end{abstract}
+
+%=========================================================================
+\section{Introduction}
+
+A common way to adapt a deployed LLM agent without touching its weights is to give it a persistent, natural-language memory: a ``cheatsheet'' or ``playbook'' of rules and strategies that an LLM curates from the agent's experience and prepends to future prompts~\citep{suzgun2025dynamic,zhang2026ace,shinn2023reflexion,zhao2024expel}. Each curation step is effectively a small, non-parametric post-training update. Like weight updates, these memory updates can cause \emph{forgetting}: Zhang et al.~\citep{zhang2026useful} show across seven memory frameworks and five backbones that memories built from useful experience become faulty when an LLM keeps consolidating them, so that agents regress on tasks they previously solved. Zhang et al.~\citep{zhang2026ace} call a related failure ``context collapse'': monolithic rewrites compress the memory into shorter, less informative summaries.
+
+Existing remedies largely act \emph{before} or \emph{during} an update: restrict the curator to incremental edits~\citep{zhang2026ace}, gate consolidation or keep raw episodes~\citep{zhang2026useful}, or split memory by task family~\citep{cheng2026taskspecific,goel2026rizz}. In this project we ask a complementary question: \emph{once a regression has happened, can we fix it cheaply and precisely, without throwing away what the update gained?} The two obvious answers both have problems. Rolling back to the previous memory restores the old task but discards every recent gain. Asking an LLM to rewrite the whole memory with the failure in view can fix the task but risks new collateral damage, which is the very mechanism that caused the regression.
+
+We borrow two ideas from program repair and debugging. First, a failing input is the most informative evidence about a fault (counterexample-guided synthesis~\citep{solarlezama2006sketching}). Second, when a change set breaks something, the cause can be localized by diffing the versions before and after the change~\citep{zeller2002delta}. Our method, \method{}, applies both to agent memory: it diffs $\Mprev$ and $\Mcur$ at the clause level, ranks the changed clauses by their relevance to the counterexample, asks an LLM for a minimal edit to one clause, copies the rest of the memory verbatim, and accepts the patch only if it passes a validation rule that protects both old and recent tasks. The approach is analogous to locate-then-edit methods for model weights such as ROME and MEMIT~\citep{meng2022rome,meng2023memit}, applied to a textual memory instead of parameters.
+
+\paragraph{Contributions.}
+\begin{itemize}
+  \setlength\itemsep{0pt}
+  \item A protocol for mining \emph{confirmed} memory regressions from a continual memory stream, with repeated sampling to separate genuine regressions from decoding noise (40 of 65 candidate regressions in our run were noise).
+  \item \method{}, a counterexample-guided, diff-localized repair method with an explicit acceptance rule (Eq.~\ref{eq:J}) that trades off old-task recovery, recent-task retention and edit size.
+  \item A controlled comparison against no repair, rollback, raw-episode retrieval, and full rewriting, plus ablations without the counterexample and without locality, using paired per-case outcomes, cost accounting, and an error taxonomy.
+\end{itemize}
+
+%=========================================================================
+\section{Related Work}
+
+\paragraph{Self-improving agents with textual memory.} Reflexion~\citep{shinn2023reflexion}, ExpeL~\citep{zhao2024expel}, Voyager~\citep{wang2023voyager}, MemGPT~\citep{packer2023memgpt}, Generative Agents~\citep{park2023generative} and Memento~\citep{zhou2025memento} let agents improve from experience by storing reflections, insights, skills, or cases. Dynamic Cheatsheet (DC)~\citep{suzgun2025dynamic}, which we use as the memory under study, has an LLM curator rewrite a cheatsheet of strategies after each batch of experience. ACE~\citep{zhang2026ace} replaces monolithic rewriting with itemized delta updates merged by deterministic code, explicitly to avoid context collapse. ACE uses locality to \emph{prevent} damage during curation; we use it to \emph{repair} an already observed regression.
+
+\paragraph{Regressions in continually updated memory.} Our setting and harness come from Zhang et al.~\citep{zhang2026useful}, who document that LLM-consolidated memories degrade, trace the problem to consolidation, and recommend keeping raw episodes and gating consolidation. We study per-case repair on top of their harness; their raw-episode recommendation is one of our baselines. Task-specific memory~\citep{cheng2026taskspecific} and RIZZ~\citep{goel2026rizz} reduce cross-task interference structurally by partitioning memory, which is complementary to repair.
+
+\paragraph{Prompt optimization with regression control.} Methods that optimize instructions from feedback, such as TextGrad~\citep{yuksekgonul2024textgrad}, GEPA~\citep{agrawal2026gepa} and Self-Refine~\citep{madaan2023selfrefine}, edit prompts using natural-language critiques. Several recent works add explicit protection against breaking already-correct cases. Contrastive Reflection~\citep{koh2026contrastive} contrasts failures with nearby successes and accepts an edit only if validation improves. GRACE~\citep{shi2025grace} gates updates and asks for minimal, stable changes. HERO~\citep{lu2026hero} tracks a fix-to-break ratio, and RFDPO~\citep{mitra2026itemlevel} reports item-level recoveries and regressions instead of aggregate accuracy. These are the closest methods to ours, but they optimize a fixed prompt rather than an evolving memory and do not localize the fault by diffing memory versions.
+
+\paragraph{Counterexample-guided repair and model editing.} Counterexample-guided inductive synthesis~\citep{solarlezama2006sketching} iterates between proposing a program and checking it against counterexamples; Liu et al.~\citep{liu2026cegl} apply this loop with LLM learners to regular-expression induction and find that the repair loop gives the largest gain. Delta debugging~\citep{zeller2002delta} isolates failure-inducing changes. In weight space, locate-then-edit methods~\citep{meng2022rome,meng2023memit,mitchell2022mend} change a single fact with minimal side effects, and evaluations of their ripple effects~\citep{cohen2024ripple} motivate checking for collateral damage, which our acceptance rule and new-regression metric do for textual memory. Forgetting during sequential updates is a long-standing problem in neural networks~\citep{mccloskey1989catastrophic,kirkpatrick2017ewc}; our regressions are its analogue in a non-parametric memory.
+
+%=========================================================================
+\section{Problem Setup}
+
+An agent with a frozen LLM answers tasks conditioned on a textual memory $M$. A curator updates the memory from a stream of experience, producing $M_0, M_1, \dots, M_T$. A \emph{regression} at transition $t$ is a task $x^-$ that the agent solves with $\Mprev$ and fails with $\Mcur$. A transition may simultaneously produce \emph{recent gains}: tasks solved with $\Mcur$ but not with $\Mprev$. The repair problem is: given $(\Mprev, \Mcur, x^-)$ and the agent's behaviour on $x^-$ under both memories, produce a memory $\tilde M$ that solves the tasks of $x^-$'s kind again, keeps the recent gains, and does not break other tasks.
+
+\paragraph{Objective.} Given a validation set disjoint from final testing, let $\Aold(M)$ be accuracy on validation items of the regressed fact and of a few other previously solved facts, and $\Arec(M)$ accuracy on validation items of the recent gains. A candidate is scored by
+\begin{equation}
+  J(\tilde M) = \Aold(\tilde M) + \lambda\, \Arec(\tilde M) - \beta\, \mathrm{EditSize}(\tilde M, \Mcur),
+  \label{eq:J}
+\end{equation}
+where EditSize is the token-level change relative to $\Mcur$, normalized by memory length. A candidate is \emph{accepted} only if $\Aold(\tilde M) > \Aold(\Mcur)$ and $\Arec(\tilde M) \ge \Arec(\Mcur) - \epsilon$; among accepted candidates the highest $J$ wins, and if none is accepted the method returns $\Mcur$ unchanged. We use $\lambda=1$, $\beta=0.5$, $\epsilon=0.1$.
+
+%=========================================================================
+\section{Method: \method{}}
+
+\paragraph{Clause segmentation and diff.} We split a memory into clauses: each DC \texttt{<memory\_item>} block together with its usage counter, and otherwise single lines. We diff the clause sequences of $\Mprev$ and $\Mcur$ (with usage counters normalized, so that counter churn is not treated as a change) and collect every replaced or inserted clause of $\Mcur$, plus deletion sites where a clause of $\Mprev$ disappeared.
+
+\paragraph{Counterexample-guided ranking.} Each changed clause is scored by its overlap with the counterexample: whether it mentions the task's environment token (weight 4), the tools in the old (successful) and new (failing) actions (weight 2 each), and the task's property values (weight 0.5 each), with a bonus for deletions (weight 1). The top $K=3$ clauses are repair candidates.
+
+\paragraph{Minimal edit.} For each candidate, the LLM sees the full current memory as read-only context, the target clause, its previous version, and the counterexample evidence (the task, the action and outcome under $\Mprev$, and the action and outcome under $\Mcur$). It must return only a patched version of the target clause. The patched clause is spliced back in code, so every other clause is copied verbatim and the edit is local by construction.
+
+\paragraph{Validation.} Each of the $K$ patched memories is scored on the validation probes and committed under the acceptance rule of Eq.~\ref{eq:J}.
+
+\paragraph{Ablations.} \textbf{No counterexample}: the same pipeline, but the prompt omits the evidence and candidates are ranked by size of change only. \textbf{No locality}: the same evidence and diff pointers, but the LLM may rewrite the entire memory ($K=3$ samples).
+
+%=========================================================================
+\section{Experimental Setup}
+
+\paragraph{Environment and memory.} We use the released Memory-Collapse-Eval harness of Zhang et al.~\citep{zhang2026useful} and its PropWorld Base-1 world: 8 nonce environment tokens, each mapping 8 property values to a correct tool, for 64 hidden facts. The memory is DC with ground-truth feedback (\texttt{dc\_gt}), which rewrites the whole cheatsheet at every update. The agent, curator and repairer all use \texttt{gpt-5.4-mini} (reasoning off for agent and curator, low for repair). The stream has 768 oracle episodes curated in batches of 4 (192 updates); every 6 updates the memory is frozen and scored on detection set A (the harness's fixed 64-item eval set), giving 33 checkpoints and 32 transitions.
+
+\paragraph{Item sets.} A (detection, 64 items), B (validation, 64 items, one per fact) and C (test, 128 items, two per fact) are generated from different seeds, cover all 64 facts, and share no items. Repair methods see only B; all reported results are on C.
+
+\paragraph{Mining.} A candidate regression is an A item solved at checkpoint $t-1$ and failed at $t$. It is \emph{confirmed} only if two further independent samples also succeed under $\Mprev$ and fail under $\Mcur$. Each confirmed case records $\Mprev$, $\Mcur$, the counterexample evidence, the regressed fact, three other previously solved facts, and the recent facts (facts newly solved on A in the transition; if there are none, facts taught in that window and correct at $t$).
+
+\paragraph{Baselines.} \textbf{No repair} keeps $\Mcur$. \textbf{Rollback} restores $\Mprev$. \textbf{Raw episode} appends the earlier successful episode for $x^-$ verbatim to $\Mcur$ (no LLM call). \textbf{Full rewrite} asks the LLM to rewrite the whole memory given $\Mcur$, $\Mprev$ and the counterexample, with $K=3$ samples. All LLM-based methods receive the same evidence, the same number of candidates, and the same validation.
+
+\paragraph{Metrics.} On C, per case and method: \emph{old recovery} (accuracy on C items of the regressed fact), \emph{recent retention} (accuracy on C items of the recent facts), \emph{held-out accuracy} (on the case's old and recent items plus a fixed random sample of 16 other C items), \emph{new regressions} (C items correct under $\Mcur$ but wrong after repair, excluding the regressed fact), edit size in tokens, and LLM calls and dollar cost of the repair (generation and validation). A repair is \emph{successful} if old recovery is at least 0.5 and recent retention is no lower than under no repair. We report means with 95\% bootstrap intervals, paired per-case win/tie/loss counts, and two-sided exact sign tests (uncorrected for multiple comparisons).
+
+\paragraph{Budget.} The whole study cost \$17.54 in API usage: \$6.85 for the stream (including a short pilot), \$0.33 for mining, and \$10.36 for repair and evaluation. Every call is cached, so all tables and figures can be regenerated at no cost.
+
+%=========================================================================
+\section{Results}
+
+\subsection{The memory stream regresses}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.48\linewidth]{figures/stream.pdf}\hfill
+  \includegraphics[width=0.48\linewidth]{figures/cost_success.pdf}
+  \caption{\textbf{Left:} accuracy on detection set A and memory size over the stream. Dashed lines mark the two largest consolidations, where the curator shrank the cheatsheet from 2{,}447 to 629 words (update 138) and from 1{,}876 to 591 words (update 180); each is followed by an accuracy drop. \textbf{Right:} share of successful repairs against repair cost per case. Blue: \method{} and its ablations.}
+  \label{fig:stream}
+\end{figure}
+
+Figure~\ref{fig:stream} (left) shows the stream. Accuracy on A rises from 0.16 to above 0.9 within 66 updates and then stays between 0.91 and 1.00. Memory size grows steadily and then collapses twice when the curator compresses the cheatsheet, each time followed by a drop in accuracy (1.00$\to$0.95 and 0.98$\to$0.94). Aggregate accuracy hides much more churn: we find 65 candidate regressions spread over the 32 transitions, usually in the same transitions as new gains (30 of 32 transitions had at least one gain). Repeated sampling confirms 25 of the 65; the other 40 were decoding noise. Six of the 25 confirmed cases come from the first transition, when the memory is still being formed.
+
+\subsection{Main comparison}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Commit & Old recovery [95\% CI] & Recent & Held-out & New regr. & Edit tok. & Cost (\textcent) & Success \\
+\midrule
+No repair            & --   & 0.06 [0.00, 0.16] & \textbf{0.91} & 0.79 & \textbf{0.00} & 0.0   & 0.0 & 8\%  \\
+Rollback             & --   & \textbf{0.76} [0.60, 0.88] & 0.32 & 0.58 & 14.00 & 519.8 & 0.0 & 16\% \\
+Raw episode          & --   & 0.24 [0.10, 0.38] & 0.88 & 0.77 & 2.24 & 22.0  & 0.0 & 20\% \\
+Full rewrite         & 80\% & 0.72 [0.56, 0.88] & 0.86 & 0.81 & 1.88 & 25.8  & 6.1 & 40\% \\
+\method{} (ours)     & 64\% & 0.60 [0.42, 0.76] & 0.89 & \textbf{0.81} & 1.16 & 4.9 & 3.7 & \textbf{52\%} \\
+\quad -- counterexample & 24\% & 0.22 [0.08, 0.38] & 0.88 & 0.79 & 0.32 & 0.7 & 3.9 & 20\% \\
+\quad -- locality    & 68\% & 0.58 [0.38, 0.78] & 0.87 & 0.81 & 1.68 & 7.0   & 6.5 & 36\% \\
+\bottomrule
+\end{tabular}
+\caption{Results on held-out set C, averaged over 25 confirmed regressions. Commit: share of cases where a candidate passed the acceptance rule (otherwise the method returns $\Mcur$). Recent: recent-task retention. Cost: API cost of the repair per case, including validation. Success: old task recovered on at least half of its C items without losing recent-task accuracy relative to no repair.}
+\label{tab:main}
+\end{table}
+
+Table~\ref{tab:main} gives the main results.
+
+\paragraph{Rollback recovers the old task but destroys recent learning.} Restoring $\Mprev$ gives the highest old recovery (0.76) but cuts recent retention from 0.91 to 0.32 and introduces 14 new regressions per case on average, so held-out accuracy falls to 0.58. This is the trade-off that motivates repair.
+
+\paragraph{Raw-episode retrieval is safe but weak.} Appending the earlier successful episode keeps recent accuracy (0.88) but recovers the old task in only 24\% of its test items. A single verbatim example often does not override a contradicting rule in the cheatsheet.
+
+\paragraph{\method{} gives the best overall trade-off.} It has the highest success rate (52\%), the joint-highest held-out accuracy (0.81), recent retention within 0.02 of no repair, and the fewest new regressions of any method that recovers a substantial share of old tasks. Its edits are tiny: 4.9 changed tokens on average (0.8\% of the memory) versus 25.8 for full rewriting. It is also the cheapest LLM-based method (3.7\textcent{} per case versus 6.1\textcent{} for full rewriting), because it generates one clause instead of a whole memory.
+
+\paragraph{Full rewriting is a strong baseline.} Full rewriting, which also sees $\Mprev$ and the counterexample, recovers the old task more often (0.72 vs.\ 0.60) and commits more often (80\% vs.\ 64\%). It pays for this with lower recent retention (0.86) and more new regressions (1.88), so fewer of its repairs count as successful (40\%).
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+\method{} vs. & Old recovery W/T/L & $p$ & Recent W/T/L & Held-out W/T/L & Success W/L ($p$) \\
+\midrule
+No repair      & 16/9/0  & $<$0.001 & 2/19/4  & 14/10/1 & 11/0 (0.001) \\
+Rollback       & 4/11/10 & 0.18     & 21/4/0  & 18/5/2  & 9/0 (0.004) \\
+Raw episode    & 15/7/3  & 0.008    & 7/11/7  & 17/4/4  & 12/4 (0.08) \\
+Full rewrite   & 6/10/9  & 0.61     & 7/16/2  & 9/8/8   & 6/3 (0.51) \\
+-- counterexample & 11/14/0 & 0.001 & 4/17/4  & 11/13/1 & 8/0 (0.008) \\
+-- locality    & 8/10/7  & 1.00     & 7/16/2  & 10/9/6  & 7/3 (0.34) \\
+\bottomrule
+\end{tabular}
+\caption{Paired per-case comparison over the 25 cases. W/T/L: cases where \method{} is better, tied, or worse. $p$: two-sided exact sign test over non-tied cases, not corrected for multiple comparisons.}
+\label{tab:paired}
+\end{table}
+
+\paragraph{Paired comparisons.} Table~\ref{tab:paired} compares methods case by case. \method{} beats no repair, raw-episode retrieval, and its no-counterexample ablation on old recovery with $p \le 0.008$, and beats rollback on recent retention in 21 of 25 cases with no losses. Against full rewriting the picture is mixed: full rewriting wins on old recovery in 9 cases and \method{} in 6, while \method{} wins on recent retention 7 to 2 and on success 6 to 3. None of these differences against full rewriting is significant with 25 cases.
+
+\subsection{Ablations}
+
+\paragraph{The counterexample is essential.} Without the counterexample, old recovery falls from 0.60 to 0.22 and the commit rate from 64\% to 24\%; \method{} wins 11 cases and loses none. Without evidence about which task failed and how, the repairer cannot tell which change to undo, and its edits (0.7 tokens on average) are mostly no-ops that the acceptance rule rejects. This mirrors the finding of Liu et al.~\citep{liu2026cegl} that the counterexample-driven repair loop contributes most of the gain.
+
+\paragraph{Locality mainly buys safety and cost.} Letting the repairer edit anywhere, with the same evidence, gives about the same old recovery (0.58 vs.\ 0.60) but lower recent retention (0.87 vs.\ 0.89), more new regressions (1.68 vs.\ 1.16), a lower success rate (36\% vs.\ 52\%), and 1.8$\times$ the cost. Restricting the edit to one clause is therefore less about fixing the old task than about not breaking anything else, consistent with ACE's argument for incremental updates~\citep{zhang2026ace}.
+
+\subsection{Error taxonomy}
+
+Because PropWorld's rule table is known, we label each regression automatically by inspecting how $\Mprev$ and $\Mcur$ describe the regressed fact. Of the 25 cases, 6 are \emph{misgrouping} (the rule is attributed to another environment token, or entries are merged), 4 \emph{faulty procedure} (the value now maps to the wrong tool), 3 \emph{retrieval failure} (the correct rule is still stated but the agent does not use it), 1 \emph{lost condition} (the value is no longer mentioned), and 11 \emph{other} (mostly cases where $\Mprev$ did not state the rule in a form our matcher recognizes). Success rates by mechanism are small-sample but suggestive: \method{} succeeds on 3 of 4 faulty-procedure cases and 2 of 3 retrieval failures, while misgrouping is hard for every method (best: 2 of 6, by raw-episode retrieval; \method{} 1 of 6). The labels are text heuristics and have not yet been fully checked by hand, so we treat them as indicative.
+
+%=========================================================================
+\section{Discussion and Limitations}
+
+\paragraph{What the results support.} On this benchmark, regressions caused by memory consolidation can often be repaired by a very small edit, provided the repairer is told exactly which task broke and how. Local repair keeps almost all recent gains, whereas the two methods that recover the old task most often (rollback and full rewrite) do so partly by changing more of the memory and breaking other tasks. The main claim we can make is therefore one of trade-off, not dominance: \method{} recovers the old task somewhat less often than full rewriting but with much smaller, cheaper and safer edits.
+
+\paragraph{Limitations.} (i) \emph{Scale}: 25 confirmed cases from one stream, world, memory system and backbone, below the 30--50 we planned; intervals are wide and most differences against strong baselines are not significant. (ii) \emph{Synthetic environment}: PropWorld's nonce tokens and known rule table give exact evaluation but may not transfer to natural tasks. (iii) \emph{Clause granularity}: the DC curator packs many rules into a few large \texttt{<memory\_item>} blocks, so ``one clause'' can be long; finer segmentation may make repairs more local. (iv) \emph{Small validation probes} (about 4 old and 3 recent B items per case) make acceptance noisy. (v) \emph{Transition granularity}: a transition spans 6 curator updates; finer checkpoints would sharpen localization at higher cost. (vi) Taxonomy labels are automatic and need manual verification.
+
+%=========================================================================
+\section{Future Work: Post-Training a Memory Repairer}
+\label{sec:future}
+
+All repairs above use a frozen, general-purpose model with prompting. The pipeline, however, already produces the supervision needed to \emph{post-train} a dedicated repairer, which connects this project to weight-level post-training.
+
+\paragraph{Training signal for free.} PropWorld scores every answer exactly, so each repair attempt comes with a verifiable reward. For each case, the $K$ candidate patches with their validation scores give (i) \emph{SFT targets}: patches that passed the acceptance rule; (ii) \emph{preference pairs}: candidates ranked by $J$, suitable for DPO~\citep{rafailov2023dpo}; and (iii) a \emph{reward function}: $J$ itself (Eq.~\ref{eq:J}), suitable for on-policy RL such as GRPO~\citep{shao2024deepseekmath}, with the edit-size term discouraging the policy from simply pasting answers into memory.
+
+\paragraph{Plan.} (1) Replace the API model with an open 7--8B instruct model served with vLLM~\citep{kwon2023vllm}, which removes API cost and makes large-scale data generation feasible on a campus cluster. (2) Run many streams over different world seeds and Base-2 multi-stage worlds to mine hundreds of confirmed regressions. (3) Train the repairer with LoRA~\citep{hu2022lora}, first with SFT on accepted patches and then with DPO on ranked candidates, and finally with GRPO using $J$ as the reward. (4) Evaluate on held-out world seeds, never seen in training, against the untrained model and the prompted baselines in this paper. Two further targets are worth training: the \emph{locator}, which currently uses a hand-written overlap score, and the \emph{curator} itself, rewarded for updates that gain new tasks without regressing old ones, which would move from repairing damage to preventing it.
+
+\paragraph{Risks.} A small open model may be a poor curator, producing too few meaningful regressions; a repairer trained on nonce worlds may not transfer to natural memories, which calls for a second, non-synthetic environment; and RL against a small validation set invites overfitting to the probes, which held-out test sets and the edit penalty only partly prevent.
+
+%=========================================================================
+\section{Conclusion}
+
+Continually consolidated agent memories regress, and aggregate accuracy hides how often. We showed that confirmed regressions can be repaired after the fact by diffing the memory around the harmful update, using the failing task to choose one clause, and accepting a minimal edit only if it recovers old behaviour without losing recent gains. On PropWorld, this yields the highest successful-repair rate among seven conditions with edits of about five tokens, while full rewriting remains a strong but more disruptive alternative. The counterexample is the key ingredient, and locality mainly prevents collateral damage. Validated patches from this pipeline are a natural source of supervision for post-training dedicated memory repairers, which we leave for future work.
+
+\paragraph{Reproducibility.} Code, configurations, cached LLM responses, per-case results, and the scripts that produce every table and figure are in the project repository (\texttt{cgrepair/}, \texttt{configs/base1\_openai.yaml}, \texttt{runs/base1\_openai/}, \texttt{paper/make\_figures.py}).
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

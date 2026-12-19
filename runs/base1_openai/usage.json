@@ -1,0 +1,169 @@
+[
+ {
+  "stage": "stream",
+  "usage": {
+   "stream_eval": {
+    "agent": {
+     "calls": 192.0,
+     "input_tokens": 191953.0,
+     "output_tokens": 2780.0,
+     "cost_usd": 0.15647475000000008,
+     "live_calls": 192.0,
+     "live_cost_usd": 0.15647475000000008
+    }
+   },
+   "stream_curate": {
+    "curator": {
+     "calls": 12.0,
+     "input_tokens": 19595.0,
+     "output_tokens": 11281.0,
+     "cost_usd": 0.06546075,
+     "live_calls": 12.0,
+     "live_cost_usd": 0.06546075
+    }
+   }
+  }
+ },
+ {
+  "stage": "stream",
+  "usage": {
+   "stream_eval": {
+    "agent": {
+     "calls": 2112.0,
+     "input_tokens": 5592059.0,
+     "output_tokens": 24068.0,
+     "cost_usd": 4.302350249999971,
+     "live_calls": 1920.0,
+     "live_cost_usd": 4.145875499999987
+    }
+   },
+   "stream_curate": {
+    "curator": {
+     "calls": 192.0,
+     "input_tokens": 617706.0,
+     "output_tokens": 463893.0,
+     "cost_usd": 2.5507979999999995,
+     "live_calls": 180.0,
+     "live_cost_usd": 2.4853372499999993
+    }
+   }
+  }
+ },
+ {
+  "stage": "mine",
+  "usage": {
+   "mine_confirm": {
+    "agent": {
+     "calls": 192.0,
+     "input_tokens": 419628.0,
+     "output_tokens": 2353.0,
+     "cost_usd": 0.32530950000000003,
+     "live_calls": 192.0,
+     "live_cost_usd": 0.32530950000000003
+    }
+   }
+  }
+ },
+ {
+  "stage": "repair",
+  "usage": {
+   "repair_baseline": {
+    "agent": {
+     "calls": 178.0,
+     "input_tokens": 299611.0,
+     "output_tokens": 2230.0,
+     "cost_usd": 0.2347432500000001,
+     "live_calls": 122.0,
+     "live_cost_usd": 0.17368800000000004
+    }
+   },
+   "repair:full_rewrite": {
+    "repair": {
+     "calls": 75.0,
+     "input_tokens": 249468.0,
+     "output_tokens": 135811.0,
+     "cost_usd": 0.7982505000000002,
+     "live_calls": 75.0,
+     "live_cost_usd": 0.7982505000000002
+    },
+    "agent": {
+     "calls": 534.0,
+     "input_tokens": 917807.0,
+     "output_tokens": 6642.0,
+     "cost_usd": 0.7182442500000012,
+     "live_calls": 492.0,
+     "live_cost_usd": 0.6733252500000008
+    }
+   },
+   "repair:local_patch": {
+    "repair": {
+     "calls": 75.0,
+     "input_tokens": 185669.0,
+     "output_tokens": 38732.0,
+     "cost_usd": 0.31354574999999996,
+     "live_calls": 75.0,
+     "live_cost_usd": 0.31354574999999996
+    },
+    "agent": {
+     "calls": 491.0,
+     "input_tokens": 777375.0,
+     "output_tokens": 6254.0,
+     "cost_usd": 0.6111742499999987,
+     "live_calls": 460.0,
+     "live_cost_usd": 0.5767777499999993
+    }
+   },
+   "repair:local_patch_no_cex": {
+    "repair": {
+     "calls": 75.0,
+     "input_tokens": 180556.0,
+     "output_tokens": 54724.0,
+     "cost_usd": 0.381675,
+     "live_calls": 42.0,
+     "live_cost_usd": 0.21571425000000002
+    },
+    "agent": {
+     "calls": 466.0,
+     "input_tokens": 745067.0,
+     "output_tokens": 5794.0,
+     "cost_usd": 0.5848732499999995,
+     "live_calls": 284.0,
+     "live_cost_usd": 0.3867405000000001
+    }
+   },
+   "repair:local_patch_no_locality": {
+    "repair": {
+     "calls": 75.0,
+     "input_tokens": 364113.0,
+     "output_tokens": 138401.0,
+     "cost_usd": 0.8958892500000002,
+     "live_calls": 75.0,
+     "live_cost_usd": 0.8958892500000002
+    },
+    "agent": {
+     "calls": 534.0,
+     "input_tokens": 937494.0,
+     "output_tokens": 6576.0,
+     "cost_usd": 0.7327125000000013,
+     "live_calls": 407.0,
+     "live_cost_usd": 0.5670465000000003
+    }
+   }
+  }
+ },
+ {
+  "stage": "evaluate",
+  "usage": {
+   "final_eval": {
+    "agent": {
+     "calls": 5404.0,
+     "input_tokens": 8625563.0,
+     "output_tokens": 70524.0,
+     "cost_usd": 6.786530250000021,
+     "live_calls": 4380.0,
+     "live_cost_usd": 5.758404750000022
+    }
+   }
+  }
+ }
+]

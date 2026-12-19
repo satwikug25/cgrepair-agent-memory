@@ -1,0 +1,4872 @@
+{
+ "A": [
+  {
+   "idx": 10000,
+   "eid": "sita",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "mtg",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=kel",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10001,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "ef",
+    "material": "mi",
+    "pattern": "pg",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "td",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=dor",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10002,
+   "eid": "sita",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "mtg",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wb",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=vin",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10003,
+   "eid": "sita",
+   "item": {
+    "color": "clg",
+    "edge": "ed",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "se",
+    "texture": "tf",
+    "weight": "we",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=mux",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10004,
+   "eid": "sita",
+   "item": {
+    "color": "fo",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pf",
+    "shape": "pob",
+    "size": "sh",
+    "texture": "tb",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=pob",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10005,
+   "eid": "sita",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "ph",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wb",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=riln",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10006,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pe",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10007,
+   "eid": "sita",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "shh",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10008,
+   "eid": "jila",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=az",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10009,
+   "eid": "jila",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "lo",
+    "pattern": "ph",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wa",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=be",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10010,
+   "eid": "jila",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "dor",
+    "size": "sg",
+    "texture": "tb",
+    "weight": "wc",
+    "core": "cg",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=cy",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10011,
+   "eid": "jila",
+   "item": {
+    "color": "du",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pe",
+    "shape": "dor",
+    "size": "sh",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=du",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10012,
+   "eid": "jila",
+   "item": {
+    "color": "em",
+    "edge": "ee",
+    "material": "nu",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "tf",
+    "weight": "we",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=em",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10013,
+   "eid": "jila",
+   "item": {
+    "color": "fo",
+    "edge": "eb",
+    "material": "mtg",
+    "pattern": "pg",
+    "shape": "riln",
+    "size": "sb",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=fo",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10014,
+   "eid": "jila",
+   "item": {
+    "color": "clg",
+    "edge": "ee",
+    "material": "mtg",
+    "pattern": "pb",
+    "shape": "riln",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "we",
+    "core": "ch",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clg",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10015,
+   "eid": "jila",
+   "item": {
+    "color": "clh",
+    "edge": "eg",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "se",
+    "texture": "td",
+    "weight": "wd",
+    "core": "ca",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10016,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "ka",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sb",
+    "texture": "tc",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=ka",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10017,
+   "eid": "tazu",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "lo",
+    "pattern": "pd",
+    "shape": "dor",
+    "size": "sg",
+    "texture": "th",
+    "weight": "we",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=lo",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10018,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "eg",
+    "material": "mi",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mi",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10019,
+   "eid": "tazu",
+   "item": {
+    "color": "em",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pc",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "tg",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=nu",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10020,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "ef",
+    "material": "op",
+    "pattern": "pf",
+    "shape": "pob",
+    "size": "sg",
+    "texture": "tb",
+    "weight": "wa",
+    "core": "cf",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=op",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10021,
+   "eid": "tazu",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "shg",
+    "size": "sg",
+    "texture": "tf",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=qu",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10022,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "ed",
+    "material": "mtg",
+    "pattern": "pa",
+    "shape": "dor",
+    "size": "sa",
+    "texture": "ta",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mtg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10023,
+   "eid": "tazu",
+   "item": {
+    "color": "clh",
+    "edge": "ef",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "th",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mth",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10024,
+   "eid": "gotu",
+   "item": {
+    "color": "fo",
+    "edge": "eb",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "kel",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wf",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pa",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10025,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "ka",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sf",
+    "texture": "te",
+    "weight": "wa",
+    "core": "ce",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10026,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "td",
+    "weight": "wf",
+    "core": "cc",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pc",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 10027,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "nu",
+    "pattern": "pd",
+    "shape": "kel",
+    "size": "sf",
+    "texture": "ta",
+    "weight": "wf",
+    "core": "cc",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pd",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10028,
+   "eid": "gotu",
+   "item": {
+    "color": "fo",
+    "edge": "eg",
+    "material": "mth",
+    "pattern": "pe",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "td",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pe",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10029,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "eh",
+    "material": "qu",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sc",
+    "texture": "tg",
+    "weight": "we",
+    "core": "cb",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10030,
+   "eid": "gotu",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10031,
+   "eid": "gotu",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "ph",
+    "shape": "shh",
+    "size": "se",
+    "texture": "th",
+    "weight": "wh",
+    "core": "ce",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=ph",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10032,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ef",
+    "material": "ka",
+    "pattern": "ph",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "ta",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=ta",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10033,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pd",
+    "shape": "riln",
+    "size": "sb",
+    "texture": "tb",
+    "weight": "wg",
+    "core": "cd",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tb",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10034,
+   "eid": "qeji",
+   "item": {
+    "color": "cy",
+    "edge": "ec",
+    "material": "lo",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "sh",
+    "texture": "tc",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tc",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10035,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wg",
+    "core": "ca",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=td",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10036,
+   "eid": "qeji",
+   "item": {
+    "color": "fo",
+    "edge": "ec",
+    "material": "qu",
+    "pattern": "pc",
+    "shape": "riln",
+    "size": "sh",
+    "texture": "te",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=te",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 10037,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "tf",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10038,
+   "eid": "qeji",
+   "item": {
+    "color": "be",
+    "edge": "ee",
+    "material": "qu",
+    "pattern": "ph",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "tg",
+    "weight": "wa",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10039,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "sg",
+    "texture": "th",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=th",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 10040,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eb",
+    "material": "mth",
+    "pattern": "pd",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "ta",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wa",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10041,
+   "eid": "gaja",
+   "item": {
+    "color": "fo",
+    "edge": "ed",
+    "material": "qu",
+    "pattern": "pg",
+    "shape": "pob",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wb",
+    "core": "cg",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10042,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "dor",
+    "size": "se",
+    "texture": "tf",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wc",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10043,
+   "eid": "gaja",
+   "item": {
+    "color": "cy",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sb",
+    "texture": "tg",
+    "weight": "wd",
+    "core": "cg",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wd",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10044,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "ef",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "dor",
+    "size": "sc",
+    "texture": "tc",
+    "weight": "we",
+    "core": "cc",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=we",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10045,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pe",
+    "shape": "riln",
+    "size": "sf",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wf",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10046,
+   "eid": "gaja",
+   "item": {
+    "color": "du",
+    "edge": "ec",
+    "material": "lo",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sh",
+    "texture": "th",
+    "weight": "wg",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wg",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10047,
+   "eid": "gaja",
+   "item": {
+    "color": "cy",
+    "edge": "ef",
+    "material": "mi",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "tc",
+    "weight": "wh",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wh",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10048,
+   "eid": "wini",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "mi",
+    "pattern": "pf",
+    "shape": "pob",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sa",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10049,
+   "eid": "wini",
+   "item": {
+    "color": "clg",
+    "edge": "ed",
+    "material": "qu",
+    "pattern": "pd",
+    "shape": "shg",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sb",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 10050,
+   "eid": "wini",
+   "item": {
+    "color": "clg",
+    "edge": "eb",
+    "material": "mi",
+    "pattern": "pb",
+    "shape": "mux",
+    "size": "sc",
+    "texture": "ta",
+    "weight": "wa",
+    "core": "cc",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sc",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10051,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ed",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "riln",
+    "size": "sd",
+    "texture": "te",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sd",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10052,
+   "eid": "wini",
+   "item": {
+    "color": "fo",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "se",
+    "texture": "tc",
+    "weight": "wf",
+    "core": "cd",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=se",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10053,
+   "eid": "wini",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "op",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wg",
+    "core": "cf",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10054,
+   "eid": "wini",
+   "item": {
+    "color": "be",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sg",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10055,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "tf",
+    "weight": "wa",
+    "core": "ca",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sh",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 10056,
+   "eid": "cera",
+   "item": {
+    "color": "du",
+    "edge": "ea",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "se",
+    "texture": "th",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ea",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10057,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "se",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cb",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 10058,
+   "eid": "cera",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "qu",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "tg",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ec",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 10059,
+   "eid": "cera",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "te",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ed",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10060,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ee",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ee",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10061,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "ef",
+    "material": "mtg",
+    "pattern": "pa",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "tb",
+    "weight": "wh",
+    "core": "cb",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ef",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 10062,
+   "eid": "cera",
+   "item": {
+    "color": "clg",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 10063,
+   "eid": "cera",
+   "item": {
+    "color": "em",
+    "edge": "eh",
+    "material": "mtg",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "tg",
+    "weight": "wb",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eh",
+   "gold_tool": "tul0"
+  }
+ ],
+ "B": [
+  {
+   "idx": 20000,
+   "eid": "sita",
+   "item": {
+    "color": "az",
+    "edge": "ef",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sh",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=kel",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20001,
+   "eid": "sita",
+   "item": {
+    "color": "em",
+    "edge": "eg",
+    "material": "mth",
+    "pattern": "pe",
+    "shape": "dor",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wa",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=dor",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20002,
+   "eid": "sita",
+   "item": {
+    "color": "em",
+    "edge": "eh",
+    "material": "mtg",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wd",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=vin",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20003,
+   "eid": "sita",
+   "item": {
+    "color": "cy",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "td",
+    "weight": "wb",
+    "core": "cd",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=mux",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20004,
+   "eid": "sita",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "tc",
+    "weight": "wc",
+    "core": "cb",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=pob",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20005,
+   "eid": "sita",
+   "item": {
+    "color": "fo",
+    "edge": "ef",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "riln",
+    "size": "sf",
+    "texture": "te",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=riln",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20006,
+   "eid": "sita",
+   "item": {
+    "color": "clg",
+    "edge": "ee",
+    "material": "qu",
+    "pattern": "pa",
+    "shape": "shg",
+    "size": "sb",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20007,
+   "eid": "sita",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "sc",
+    "texture": "th",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20008,
+   "eid": "jila",
+   "item": {
+    "color": "az",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wa",
+    "core": "cg",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=az",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20009,
+   "eid": "jila",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pf",
+    "shape": "shh",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "cb",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=be",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20010,
+   "eid": "jila",
+   "item": {
+    "color": "cy",
+    "edge": "ee",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sc",
+    "texture": "te",
+    "weight": "wb",
+    "core": "ce",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=cy",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20011,
+   "eid": "jila",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "shg",
+    "size": "sc",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=du",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20012,
+   "eid": "jila",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pf",
+    "shape": "shh",
+    "size": "sg",
+    "texture": "ta",
+    "weight": "wa",
+    "core": "cg",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=em",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20013,
+   "eid": "jila",
+   "item": {
+    "color": "fo",
+    "edge": "ed",
+    "material": "qu",
+    "pattern": "pd",
+    "shape": "mux",
+    "size": "sa",
+    "texture": "td",
+    "weight": "wd",
+    "core": "cb",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=fo",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20014,
+   "eid": "jila",
+   "item": {
+    "color": "clg",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clg",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20015,
+   "eid": "jila",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "mi",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sc",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "ch",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20016,
+   "eid": "tazu",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "se",
+    "texture": "tf",
+    "weight": "wc",
+    "core": "cb",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=ka",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20017,
+   "eid": "tazu",
+   "item": {
+    "color": "fo",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "pe",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "ca",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=lo",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20018,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "mux",
+    "size": "sc",
+    "texture": "td",
+    "weight": "wc",
+    "core": "cf",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mi",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20019,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "eb",
+    "material": "nu",
+    "pattern": "pb",
+    "shape": "shh",
+    "size": "sa",
+    "texture": "tg",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=nu",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20020,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "ec",
+    "material": "op",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "th",
+    "weight": "wa",
+    "core": "cc",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=op",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20021,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "vin",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=qu",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20022,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "ed",
+    "material": "mtg",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "sc",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mtg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20023,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "eb",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "kel",
+    "size": "se",
+    "texture": "te",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mth",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20024,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "ec",
+    "material": "mth",
+    "pattern": "pa",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pa",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20025,
+   "eid": "gotu",
+   "item": {
+    "color": "az",
+    "edge": "ed",
+    "material": "mi",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20026,
+   "eid": "gotu",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sb",
+    "texture": "te",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pc",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 20027,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "mth",
+    "pattern": "pd",
+    "shape": "shh",
+    "size": "sh",
+    "texture": "td",
+    "weight": "wc",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pd",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20028,
+   "eid": "gotu",
+   "item": {
+    "color": "az",
+    "edge": "ee",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "sf",
+    "texture": "te",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pe",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20029,
+   "eid": "gotu",
+   "item": {
+    "color": "du",
+    "edge": "ec",
+    "material": "mtg",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "tb",
+    "weight": "wb",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20030,
+   "eid": "gotu",
+   "item": {
+    "color": "cy",
+    "edge": "eh",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "dor",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wd",
+    "core": "cc",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20031,
+   "eid": "gotu",
+   "item": {
+    "color": "em",
+    "edge": "ee",
+    "material": "lo",
+    "pattern": "ph",
+    "shape": "riln",
+    "size": "sf",
+    "texture": "th",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=ph",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20032,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "ed",
+    "material": "mth",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=ta",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20033,
+   "eid": "qeji",
+   "item": {
+    "color": "fo",
+    "edge": "eh",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "sb",
+    "texture": "tb",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tb",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20034,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "ee",
+    "material": "ka",
+    "pattern": "ph",
+    "shape": "riln",
+    "size": "sc",
+    "texture": "tc",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tc",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20035,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sf",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cc",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=td",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20036,
+   "eid": "qeji",
+   "item": {
+    "color": "be",
+    "edge": "eb",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "te",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=te",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 20037,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "mth",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sc",
+    "texture": "tf",
+    "weight": "we",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20038,
+   "eid": "qeji",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pd",
+    "shape": "vin",
+    "size": "sc",
+    "texture": "tg",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20039,
+   "eid": "qeji",
+   "item": {
+    "color": "em",
+    "edge": "ec",
+    "material": "mth",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "sc",
+    "texture": "th",
+    "weight": "wf",
+    "core": "ca",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=th",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 20040,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "eb",
+    "material": "nu",
+    "pattern": "pa",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "tf",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wa",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20041,
+   "eid": "gaja",
+   "item": {
+    "color": "du",
+    "edge": "ee",
+    "material": "op",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "se",
+    "texture": "td",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20042,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pc",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wc",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20043,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "nu",
+    "pattern": "pb",
+    "shape": "mux",
+    "size": "sg",
+    "texture": "th",
+    "weight": "wd",
+    "core": "cd",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wd",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20044,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "shh",
+    "size": "se",
+    "texture": "tf",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=we",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20045,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eb",
+    "material": "mtg",
+    "pattern": "pd",
+    "shape": "mux",
+    "size": "se",
+    "texture": "td",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wf",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20046,
+   "eid": "gaja",
+   "item": {
+    "color": "clg",
+    "edge": "eg",
+    "material": "lo",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "th",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wg",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20047,
+   "eid": "gaja",
+   "item": {
+    "color": "du",
+    "edge": "ef",
+    "material": "op",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "sf",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wh",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20048,
+   "eid": "wini",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "ta",
+    "weight": "wb",
+    "core": "cc",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sa",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20049,
+   "eid": "wini",
+   "item": {
+    "color": "be",
+    "edge": "eh",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "vin",
+    "size": "sb",
+    "texture": "tb",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sb",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 20050,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "ec",
+    "material": "op",
+    "pattern": "pb",
+    "shape": "shh",
+    "size": "sc",
+    "texture": "ta",
+    "weight": "wb",
+    "core": "ca",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sc",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20051,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "te",
+    "weight": "wb",
+    "core": "cd",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sd",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20052,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ef",
+    "material": "lo",
+    "pattern": "pa",
+    "shape": "vin",
+    "size": "se",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=se",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20053,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "eg",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20054,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "qu",
+    "pattern": "pb",
+    "shape": "kel",
+    "size": "sg",
+    "texture": "tc",
+    "weight": "wd",
+    "core": "ce",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20055,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "mth",
+    "pattern": "pa",
+    "shape": "dor",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wa",
+    "core": "cg",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sh",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 20056,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ea",
+    "material": "qu",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "td",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ea",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20057,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "mi",
+    "pattern": "pa",
+    "shape": "mux",
+    "size": "sh",
+    "texture": "td",
+    "weight": "wh",
+    "core": "ca",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 20058,
+   "eid": "cera",
+   "item": {
+    "color": "az",
+    "edge": "ec",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "se",
+    "texture": "tc",
+    "weight": "wd",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ec",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 20059,
+   "eid": "cera",
+   "item": {
+    "color": "az",
+    "edge": "ed",
+    "material": "mtg",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "te",
+    "weight": "wg",
+    "core": "ca",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ed",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20060,
+   "eid": "cera",
+   "item": {
+    "color": "be",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "wd",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ee",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20061,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ef",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sg",
+    "texture": "te",
+    "weight": "wd",
+    "core": "ch",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ef",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 20062,
+   "eid": "cera",
+   "item": {
+    "color": "clh",
+    "edge": "eg",
+    "material": "qu",
+    "pattern": "ph",
+    "shape": "kel",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 20063,
+   "eid": "cera",
+   "item": {
+    "color": "clg",
+    "edge": "eh",
+    "material": "mi",
+    "pattern": "pa",
+    "shape": "shh",
+    "size": "sc",
+    "texture": "te",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eh",
+   "gold_tool": "tul0"
+  }
+ ],
+ "C": [
+  {
+   "idx": 30000,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "ef",
+    "material": "qu",
+    "pattern": "pd",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wc",
+    "core": "cf",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=kel",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30001,
+   "eid": "sita",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "dor",
+    "size": "sd",
+    "texture": "tf",
+    "weight": "wb",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=dor",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30002,
+   "eid": "sita",
+   "item": {
+    "color": "az",
+    "edge": "ef",
+    "material": "mtg",
+    "pattern": "pf",
+    "shape": "vin",
+    "size": "sc",
+    "texture": "tf",
+    "weight": "wb",
+    "core": "ch",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=vin",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30003,
+   "eid": "sita",
+   "item": {
+    "color": "clh",
+    "edge": "ef",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "mux",
+    "size": "sa",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=mux",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30004,
+   "eid": "sita",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "pob",
+    "size": "se",
+    "texture": "tf",
+    "weight": "we",
+    "core": "ch",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=pob",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30005,
+   "eid": "sita",
+   "item": {
+    "color": "fo",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "riln",
+    "size": "sb",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=riln",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30006,
+   "eid": "sita",
+   "item": {
+    "color": "az",
+    "edge": "ed",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sh",
+    "texture": "tb",
+    "weight": "wa",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30007,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "ec",
+    "material": "ka",
+    "pattern": "pd",
+    "shape": "shh",
+    "size": "se",
+    "texture": "tb",
+    "weight": "wb",
+    "core": "cb",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30008,
+   "eid": "jila",
+   "item": {
+    "color": "az",
+    "edge": "ec",
+    "material": "qu",
+    "pattern": "pf",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "tc",
+    "weight": "we",
+    "core": "ce",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=az",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30009,
+   "eid": "jila",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "op",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "sf",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=be",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30010,
+   "eid": "jila",
+   "item": {
+    "color": "cy",
+    "edge": "ec",
+    "material": "mth",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "tg",
+    "weight": "wd",
+    "core": "cb",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=cy",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30011,
+   "eid": "jila",
+   "item": {
+    "color": "du",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sf",
+    "texture": "td",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=du",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30012,
+   "eid": "jila",
+   "item": {
+    "color": "em",
+    "edge": "ec",
+    "material": "mtg",
+    "pattern": "pe",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "ta",
+    "weight": "wh",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=em",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30013,
+   "eid": "jila",
+   "item": {
+    "color": "fo",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "th",
+    "weight": "wc",
+    "core": "cg",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=fo",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30014,
+   "eid": "jila",
+   "item": {
+    "color": "clg",
+    "edge": "ef",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "shh",
+    "size": "sh",
+    "texture": "tb",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clg",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30015,
+   "eid": "jila",
+   "item": {
+    "color": "clh",
+    "edge": "ec",
+    "material": "lo",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wa",
+    "core": "ca",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30016,
+   "eid": "tazu",
+   "item": {
+    "color": "fo",
+    "edge": "eb",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=ka",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30017,
+   "eid": "tazu",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "lo",
+    "pattern": "pa",
+    "shape": "shh",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=lo",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30018,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pb",
+    "shape": "shh",
+    "size": "sg",
+    "texture": "tc",
+    "weight": "we",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mi",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30019,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sg",
+    "texture": "tc",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=nu",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30020,
+   "eid": "tazu",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "op",
+    "pattern": "pb",
+    "shape": "mux",
+    "size": "sg",
+    "texture": "tc",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=op",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30021,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "ea",
+    "material": "qu",
+    "pattern": "pg",
+    "shape": "vin",
+    "size": "sc",
+    "texture": "td",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=qu",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30022,
+   "eid": "tazu",
+   "item": {
+    "color": "fo",
+    "edge": "eg",
+    "material": "mtg",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "sf",
+    "texture": "tg",
+    "weight": "wd",
+    "core": "cc",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mtg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30023,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "ed",
+    "material": "mth",
+    "pattern": "pd",
+    "shape": "vin",
+    "size": "sg",
+    "texture": "th",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mth",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30024,
+   "eid": "gotu",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "mtg",
+    "pattern": "pa",
+    "shape": "mux",
+    "size": "sa",
+    "texture": "th",
+    "weight": "wg",
+    "core": "cf",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pa",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30025,
+   "eid": "gotu",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "qu",
+    "pattern": "pb",
+    "shape": "dor",
+    "size": "sb",
+    "texture": "tb",
+    "weight": "wg",
+    "core": "cb",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30026,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "riln",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pc",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 30027,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "eb",
+    "material": "mi",
+    "pattern": "pd",
+    "shape": "dor",
+    "size": "sf",
+    "texture": "ta",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pd",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30028,
+   "eid": "gotu",
+   "item": {
+    "color": "em",
+    "edge": "eg",
+    "material": "mth",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "sf",
+    "texture": "tb",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pe",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30029,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "ed",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "sc",
+    "texture": "td",
+    "weight": "wg",
+    "core": "cf",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30030,
+   "eid": "gotu",
+   "item": {
+    "color": "cy",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "pg",
+    "shape": "pob",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wd",
+    "core": "cg",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30031,
+   "eid": "gotu",
+   "item": {
+    "color": "em",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "tc",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=ph",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30032,
+   "eid": "qeji",
+   "item": {
+    "color": "clg",
+    "edge": "ef",
+    "material": "ka",
+    "pattern": "pb",
+    "shape": "mux",
+    "size": "sc",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=ta",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30033,
+   "eid": "qeji",
+   "item": {
+    "color": "cy",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "se",
+    "texture": "tb",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tb",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30034,
+   "eid": "qeji",
+   "item": {
+    "color": "du",
+    "edge": "ea",
+    "material": "mth",
+    "pattern": "pe",
+    "shape": "pob",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "we",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tc",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30035,
+   "eid": "qeji",
+   "item": {
+    "color": "cy",
+    "edge": "ef",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "pob",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=td",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30036,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "eb",
+    "material": "lo",
+    "pattern": "pe",
+    "shape": "riln",
+    "size": "sf",
+    "texture": "te",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=te",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 30037,
+   "eid": "qeji",
+   "item": {
+    "color": "clg",
+    "edge": "ea",
+    "material": "qu",
+    "pattern": "pf",
+    "shape": "dor",
+    "size": "sa",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "cc",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30038,
+   "eid": "qeji",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "pd",
+    "shape": "riln",
+    "size": "sh",
+    "texture": "tg",
+    "weight": "wb",
+    "core": "ch",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30039,
+   "eid": "qeji",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wa",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=th",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30040,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pe",
+    "shape": "riln",
+    "size": "se",
+    "texture": "td",
+    "weight": "wa",
+    "core": "cc",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wa",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30041,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "eb",
+    "material": "mtg",
+    "pattern": "pd",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "tc",
+    "weight": "wb",
+    "core": "cb",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30042,
+   "eid": "gaja",
+   "item": {
+    "color": "fo",
+    "edge": "ea",
+    "material": "mi",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sb",
+    "texture": "tg",
+    "weight": "wc",
+    "core": "cg",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wc",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30043,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eg",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "se",
+    "texture": "td",
+    "weight": "wd",
+    "core": "cf",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wd",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30044,
+   "eid": "gaja",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "tb",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=we",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30045,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "ee",
+    "material": "mtg",
+    "pattern": "pc",
+    "shape": "pob",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wf",
+    "core": "cb",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wf",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30046,
+   "eid": "gaja",
+   "item": {
+    "color": "az",
+    "edge": "ed",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wg",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30047,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pd",
+    "shape": "kel",
+    "size": "sg",
+    "texture": "ta",
+    "weight": "wh",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wh",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30048,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pe",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sa",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30049,
+   "eid": "wini",
+   "item": {
+    "color": "fo",
+    "edge": "eg",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "kel",
+    "size": "sb",
+    "texture": "th",
+    "weight": "wd",
+    "core": "ca",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sb",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30050,
+   "eid": "wini",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "nu",
+    "pattern": "pd",
+    "shape": "riln",
+    "size": "sc",
+    "texture": "tg",
+    "weight": "wb",
+    "core": "cb",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sc",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30051,
+   "eid": "wini",
+   "item": {
+    "color": "fo",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cc",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sd",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30052,
+   "eid": "wini",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "mtg",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "se",
+    "texture": "tg",
+    "weight": "wd",
+    "core": "cb",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=se",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30053,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "mth",
+    "pattern": "pa",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "cb",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30054,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30055,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sh",
+    "texture": "tb",
+    "weight": "wa",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sh",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30056,
+   "eid": "cera",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "mth",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "sd",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ea",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30057,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "eb",
+    "material": "qu",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sc",
+    "texture": "th",
+    "weight": "wa",
+    "core": "cd",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30058,
+   "eid": "cera",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "qu",
+    "pattern": "pd",
+    "shape": "vin",
+    "size": "se",
+    "texture": "tg",
+    "weight": "wa",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ec",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30059,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "ed",
+    "material": "nu",
+    "pattern": "pa",
+    "shape": "dor",
+    "size": "sg",
+    "texture": "tb",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ed",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30060,
+   "eid": "cera",
+   "item": {
+    "color": "em",
+    "edge": "ee",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "riln",
+    "size": "sd",
+    "texture": "td",
+    "weight": "wf",
+    "core": "cb",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ee",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30061,
+   "eid": "cera",
+   "item": {
+    "color": "az",
+    "edge": "ef",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wa",
+    "core": "cf",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ef",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30062,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "eg",
+    "material": "mtg",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "se",
+    "texture": "te",
+    "weight": "we",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30063,
+   "eid": "cera",
+   "item": {
+    "color": "cy",
+    "edge": "eh",
+    "material": "ka",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "sa",
+    "texture": "te",
+    "weight": "we",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30064,
+   "eid": "sita",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "mth",
+    "pattern": "ph",
+    "shape": "kel",
+    "size": "sg",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=kel",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30065,
+   "eid": "sita",
+   "item": {
+    "color": "fo",
+    "edge": "eh",
+    "material": "mi",
+    "pattern": "ph",
+    "shape": "dor",
+    "size": "sg",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=dor",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30066,
+   "eid": "sita",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pe",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "tg",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=vin",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30067,
+   "eid": "sita",
+   "item": {
+    "color": "em",
+    "edge": "ef",
+    "material": "nu",
+    "pattern": "pc",
+    "shape": "mux",
+    "size": "se",
+    "texture": "td",
+    "weight": "wh",
+    "core": "ch",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=mux",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30068,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "mtg",
+    "pattern": "pf",
+    "shape": "pob",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=pob",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30069,
+   "eid": "sita",
+   "item": {
+    "color": "cy",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pg",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "tb",
+    "weight": "we",
+    "core": "ch",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=riln",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30070,
+   "eid": "sita",
+   "item": {
+    "color": "be",
+    "edge": "ee",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "th",
+    "weight": "wd",
+    "core": "cg",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30071,
+   "eid": "sita",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "ph",
+    "shape": "shh",
+    "size": "se",
+    "texture": "ta",
+    "weight": "wf",
+    "core": "cc",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "sita|shape=shh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30072,
+   "eid": "jila",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "ka",
+    "pattern": "pb",
+    "shape": "riln",
+    "size": "sh",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=az",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30073,
+   "eid": "jila",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "qu",
+    "pattern": "pb",
+    "shape": "shh",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wg",
+    "core": "ce",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=be",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30074,
+   "eid": "jila",
+   "item": {
+    "color": "cy",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pb",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "tf",
+    "weight": "wg",
+    "core": "ch",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=cy",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30075,
+   "eid": "jila",
+   "item": {
+    "color": "du",
+    "edge": "eg",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "shh",
+    "size": "se",
+    "texture": "tc",
+    "weight": "wf",
+    "core": "cc",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=du",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30076,
+   "eid": "jila",
+   "item": {
+    "color": "em",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pb",
+    "shape": "shh",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "cg",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=em",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30077,
+   "eid": "jila",
+   "item": {
+    "color": "fo",
+    "edge": "ee",
+    "material": "op",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sh",
+    "texture": "tf",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=fo",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30078,
+   "eid": "jila",
+   "item": {
+    "color": "clg",
+    "edge": "ec",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "pob",
+    "size": "sc",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cb",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clg",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30079,
+   "eid": "jila",
+   "item": {
+    "color": "clh",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "sd",
+    "texture": "tc",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "jila|color=clh",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30080,
+   "eid": "tazu",
+   "item": {
+    "color": "clh",
+    "edge": "ed",
+    "material": "ka",
+    "pattern": "pd",
+    "shape": "mux",
+    "size": "sc",
+    "texture": "tf",
+    "weight": "wh",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=ka",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30081,
+   "eid": "tazu",
+   "item": {
+    "color": "clg",
+    "edge": "ea",
+    "material": "lo",
+    "pattern": "pe",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "tf",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=lo",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30082,
+   "eid": "tazu",
+   "item": {
+    "color": "cy",
+    "edge": "eg",
+    "material": "mi",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sg",
+    "texture": "te",
+    "weight": "wc",
+    "core": "ce",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mi",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30083,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "eb",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "td",
+    "weight": "wh",
+    "core": "ch",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=nu",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30084,
+   "eid": "tazu",
+   "item": {
+    "color": "clg",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pd",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=op",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30085,
+   "eid": "tazu",
+   "item": {
+    "color": "du",
+    "edge": "ef",
+    "material": "qu",
+    "pattern": "ph",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "tg",
+    "weight": "wf",
+    "core": "cg",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=qu",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30086,
+   "eid": "tazu",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "mtg",
+    "pattern": "pe",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wh",
+    "core": "cf",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mtg",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30087,
+   "eid": "tazu",
+   "item": {
+    "color": "be",
+    "edge": "ec",
+    "material": "mth",
+    "pattern": "pa",
+    "shape": "pob",
+    "size": "sa",
+    "texture": "tg",
+    "weight": "we",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "tazu|material=mth",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30088,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "ef",
+    "material": "op",
+    "pattern": "pa",
+    "shape": "shg",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wa",
+    "core": "cf",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pa",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30089,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "eb",
+    "material": "mth",
+    "pattern": "pb",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wd",
+    "core": "cd",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30090,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "eh",
+    "material": "mi",
+    "pattern": "pc",
+    "shape": "vin",
+    "size": "sg",
+    "texture": "tf",
+    "weight": "wa",
+    "core": "cb",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pc",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 30091,
+   "eid": "gotu",
+   "item": {
+    "color": "clg",
+    "edge": "eb",
+    "material": "op",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sh",
+    "texture": "td",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pd",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30092,
+   "eid": "gotu",
+   "item": {
+    "color": "az",
+    "edge": "eb",
+    "material": "mth",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pe",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30093,
+   "eid": "gotu",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "mth",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sc",
+    "texture": "tb",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30094,
+   "eid": "gotu",
+   "item": {
+    "color": "clg",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sd",
+    "texture": "tf",
+    "weight": "wd",
+    "core": "cc",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=pg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30095,
+   "eid": "gotu",
+   "item": {
+    "color": "be",
+    "edge": "eb",
+    "material": "lo",
+    "pattern": "ph",
+    "shape": "riln",
+    "size": "sh",
+    "texture": "tg",
+    "weight": "wa",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gotu|pattern=ph",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30096,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sh",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=ta",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30097,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "nu",
+    "pattern": "pg",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "tb",
+    "weight": "wb",
+    "core": "cf",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tb",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30098,
+   "eid": "qeji",
+   "item": {
+    "color": "fo",
+    "edge": "eh",
+    "material": "ka",
+    "pattern": "pc",
+    "shape": "vin",
+    "size": "sa",
+    "texture": "tc",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tc",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30099,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "ec",
+    "material": "mi",
+    "pattern": "pg",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cb",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=td",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30100,
+   "eid": "qeji",
+   "item": {
+    "color": "du",
+    "edge": "eg",
+    "material": "lo",
+    "pattern": "pd",
+    "shape": "mux",
+    "size": "sh",
+    "texture": "te",
+    "weight": "wc",
+    "core": "cc",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=te",
+   "gold_tool": "tul7"
+  },
+  {
+   "idx": 30101,
+   "eid": "qeji",
+   "item": {
+    "color": "az",
+    "edge": "eb",
+    "material": "qu",
+    "pattern": "pe",
+    "shape": "kel",
+    "size": "sb",
+    "texture": "tf",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30102,
+   "eid": "qeji",
+   "item": {
+    "color": "du",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pa",
+    "shape": "kel",
+    "size": "sb",
+    "texture": "tg",
+    "weight": "wg",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=tg",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30103,
+   "eid": "qeji",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "ka",
+    "pattern": "pd",
+    "shape": "kel",
+    "size": "sd",
+    "texture": "th",
+    "weight": "wg",
+    "core": "cd",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "qeji|texture=th",
+   "gold_tool": "tul6"
+  },
+  {
+   "idx": 30104,
+   "eid": "gaja",
+   "item": {
+    "color": "clh",
+    "edge": "ee",
+    "material": "lo",
+    "pattern": "pd",
+    "shape": "shh",
+    "size": "sf",
+    "texture": "te",
+    "weight": "wa",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wa",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30105,
+   "eid": "gaja",
+   "item": {
+    "color": "clg",
+    "edge": "eh",
+    "material": "mth",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sc",
+    "texture": "th",
+    "weight": "wb",
+    "core": "ce",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30106,
+   "eid": "gaja",
+   "item": {
+    "color": "em",
+    "edge": "eg",
+    "material": "ka",
+    "pattern": "pf",
+    "shape": "shh",
+    "size": "sg",
+    "texture": "te",
+    "weight": "wc",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wc",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30107,
+   "eid": "gaja",
+   "item": {
+    "color": "em",
+    "edge": "ef",
+    "material": "mtg",
+    "pattern": "pg",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wd",
+    "core": "ch",
+    "sheen": "hc",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wd",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30108,
+   "eid": "gaja",
+   "item": {
+    "color": "cy",
+    "edge": "ed",
+    "material": "ka",
+    "pattern": "pb",
+    "shape": "shg",
+    "size": "se",
+    "texture": "tb",
+    "weight": "we",
+    "core": "cd",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=we",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30109,
+   "eid": "gaja",
+   "item": {
+    "color": "clg",
+    "edge": "ea",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wf",
+    "core": "cd",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wf",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30110,
+   "eid": "gaja",
+   "item": {
+    "color": "em",
+    "edge": "eg",
+    "material": "mth",
+    "pattern": "pg",
+    "shape": "pob",
+    "size": "sa",
+    "texture": "tb",
+    "weight": "wg",
+    "core": "cd",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wg",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30111,
+   "eid": "gaja",
+   "item": {
+    "color": "be",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "ph",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "th",
+    "weight": "wh",
+    "core": "cg",
+    "sheen": "ha",
+    "finish": "fz2"
+   },
+   "fact": "gaja|weight=wh",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30112,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "eb",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "riln",
+    "size": "sa",
+    "texture": "tf",
+    "weight": "wf",
+    "core": "cf",
+    "sheen": "hg",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sa",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30113,
+   "eid": "wini",
+   "item": {
+    "color": "clh",
+    "edge": "ea",
+    "material": "nu",
+    "pattern": "pd",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "tg",
+    "weight": "wd",
+    "core": "ch",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sb",
+   "gold_tool": "tul3"
+  },
+  {
+   "idx": 30114,
+   "eid": "wini",
+   "item": {
+    "color": "be",
+    "edge": "eh",
+    "material": "op",
+    "pattern": "pc",
+    "shape": "shg",
+    "size": "sc",
+    "texture": "td",
+    "weight": "wh",
+    "core": "cc",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sc",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30115,
+   "eid": "wini",
+   "item": {
+    "color": "du",
+    "edge": "eh",
+    "material": "nu",
+    "pattern": "pf",
+    "shape": "pob",
+    "size": "sd",
+    "texture": "ta",
+    "weight": "we",
+    "core": "cb",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sd",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30116,
+   "eid": "wini",
+   "item": {
+    "color": "fo",
+    "edge": "eh",
+    "material": "lo",
+    "pattern": "ph",
+    "shape": "vin",
+    "size": "se",
+    "texture": "ta",
+    "weight": "we",
+    "core": "cg",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=se",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30117,
+   "eid": "wini",
+   "item": {
+    "color": "cy",
+    "edge": "ea",
+    "material": "mtg",
+    "pattern": "pd",
+    "shape": "mux",
+    "size": "sf",
+    "texture": "tg",
+    "weight": "wa",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sf",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30118,
+   "eid": "wini",
+   "item": {
+    "color": "du",
+    "edge": "ef",
+    "material": "lo",
+    "pattern": "pf",
+    "shape": "riln",
+    "size": "sg",
+    "texture": "tf",
+    "weight": "wg",
+    "core": "ch",
+    "sheen": "hb",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30119,
+   "eid": "wini",
+   "item": {
+    "color": "em",
+    "edge": "ed",
+    "material": "ka",
+    "pattern": "pg",
+    "shape": "shh",
+    "size": "sh",
+    "texture": "tb",
+    "weight": "wf",
+    "core": "ce",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "wini|size=sh",
+   "gold_tool": "tul2"
+  },
+  {
+   "idx": 30120,
+   "eid": "cera",
+   "item": {
+    "color": "az",
+    "edge": "ea",
+    "material": "op",
+    "pattern": "pf",
+    "shape": "mux",
+    "size": "sh",
+    "texture": "th",
+    "weight": "wb",
+    "core": "cg",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ea",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30121,
+   "eid": "cera",
+   "item": {
+    "color": "clh",
+    "edge": "eb",
+    "material": "lo",
+    "pattern": "pa",
+    "shape": "kel",
+    "size": "sd",
+    "texture": "ta",
+    "weight": "wc",
+    "core": "ca",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eb",
+   "gold_tool": "tul1"
+  },
+  {
+   "idx": 30122,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ec",
+    "material": "qu",
+    "pattern": "pg",
+    "shape": "mux",
+    "size": "sa",
+    "texture": "te",
+    "weight": "wf",
+    "core": "ch",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ec",
+   "gold_tool": "tul4"
+  },
+  {
+   "idx": 30123,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ed",
+    "material": "op",
+    "pattern": "pe",
+    "shape": "vin",
+    "size": "sf",
+    "texture": "tc",
+    "weight": "wf",
+    "core": "cd",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ed",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30124,
+   "eid": "cera",
+   "item": {
+    "color": "be",
+    "edge": "ee",
+    "material": "lo",
+    "pattern": "pc",
+    "shape": "vin",
+    "size": "sg",
+    "texture": "th",
+    "weight": "wc",
+    "core": "cb",
+    "sheen": "hf",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ee",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30125,
+   "eid": "cera",
+   "item": {
+    "color": "fo",
+    "edge": "ef",
+    "material": "mi",
+    "pattern": "pf",
+    "shape": "kel",
+    "size": "sa",
+    "texture": "tc",
+    "weight": "wb",
+    "core": "ce",
+    "sheen": "hd",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=ef",
+   "gold_tool": "tul0"
+  },
+  {
+   "idx": 30126,
+   "eid": "cera",
+   "item": {
+    "color": "be",
+    "edge": "eg",
+    "material": "nu",
+    "pattern": "pe",
+    "shape": "shh",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wd",
+    "core": "cd",
+    "sheen": "he",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eg",
+   "gold_tool": "tul5"
+  },
+  {
+   "idx": 30127,
+   "eid": "cera",
+   "item": {
+    "color": "az",
+    "edge": "eh",
+    "material": "nu",
+    "pattern": "pb",
+    "shape": "pob",
+    "size": "sb",
+    "texture": "ta",
+    "weight": "wg",
+    "core": "cc",
+    "sheen": "hh",
+    "finish": "fz2"
+   },
+   "fact": "cera|edge=eh",
+   "gold_tool": "tul0"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+[mine] {'transitions': 32, 'candidate_regressions': 65, 'confirmed': 25, 'transitions_with_gain': 30, 'cases_kept': 25}
+[cgrepair] total spent in this run so far: $7.18 (cap $18.00)
