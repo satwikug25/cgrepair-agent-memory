@@ -208,7 +208,7 @@ All repairs above use a frozen, general-purpose model with prompting. The pipeli
 
 Continually consolidated agent memories regress, and aggregate accuracy hides how often. We showed that confirmed regressions can be repaired after the fact by diffing the memory around the harmful update, using the failing task to choose one clause, and accepting a minimal edit only if it recovers old behaviour without losing recent gains. On PropWorld, this yields the highest successful-repair rate among seven conditions with edits of about five tokens, while full rewriting remains a strong but more disruptive alternative. The counterexample is the key ingredient, and locality mainly prevents collateral damage. Validated patches from this pipeline are a natural source of supervision for post-training dedicated memory repairers, which we leave for future work.
 
-\paragraph{Reproducibility.} Code, configurations, cached LLM responses, per-case results, and the scripts that produce every table and figure are in the project repository (\texttt{cgrepair/}, \texttt{configs/base1\_openai.yaml}, \texttt{runs/base1\_openai/}, \texttt{paper/make\_figures.py}).
+\paragraph{Reproducibility.} Code, configurations, cached LLM responses, per-case results, and the scripts that produce every table and figure are at \url{https://github.com/satwikug25/cgrepair-agent-memory} (\texttt{cgrepair/}, \texttt{configs/base1\_openai.yaml}, \texttt{runs/base1\_openai/}, \texttt{paper/make\_figures.py}).
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
